@@ -1,0 +1,4 @@
+image: node:26
+command: npm ci && npm run build
+public: out
+image_entrypoint: false
