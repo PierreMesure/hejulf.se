@@ -39,15 +39,6 @@ export default function ContactUs() {
   const [showSuccessMessage, setShowSuccessMessage] = useState(false);
   const [showFailureMessage, setShowFailureMessage] = useState(false);
 
-  const videoJsOptions = {
-    autoplay: true,
-    controls: true,
-    fluid: true,
-    sources: [{
-      src: 'hejulf.mp4'
-    }]
-  }
-
   const handleValidation = () => {
     let tempErrors = {};
     let isValid = true;
@@ -362,7 +353,7 @@ export default function ContactUs() {
           </p>
 
           <div className="sm:mx-10 md:mx-20 lg:mx-80 my-5">
-              <VideoPlayer {...videoJsOptions} />
+              <VideoPlayer src="/hejulf.mp4" />
           </div>
 
 
